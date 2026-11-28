@@ -1,5 +1,5 @@
 ---
-title: "Três livros técnicos para continuar seus estudos de Bitcoin"
+title: "Quatro livros técnicos para continuar seus estudos de Bitcoin"
 date: 2026-10-13 00:00:00 -0300
 categories:
   - Guia
@@ -8,10 +8,10 @@ categories:
 author_staff_member: breno-brito
 image: "/uploads/livro.png"
 large_header: false
-description: "Como escolher entre Mastering Bitcoin, Programming Bitcoin e Mastering the Lightning Network, com fontes dos autores e uma sequência de estudo."
+description: "Como escolher entre Mastering Bitcoin, Programming Bitcoin, Mastering the Lightning Network e Bitcoin Development Philosophy, com fontes dos autores e uma sequência de estudo."
 ---
 
-Depois de uma introdução, surgem perguntas que pedem mais detalhe: como uma transação é construída, o que um nó verifica e como funcionam os canais Lightning? Os livros abaixo ajudam a avançar nesses assuntos, cada um com uma proposta diferente.
+Depois de uma introdução, surgem perguntas que pedem mais detalhe: como uma transação é construída, o que um nó verifica, como funcionam os canais Lightning e por que o Bitcoin foi projetado assim? Os livros abaixo ajudam a avançar nesses assuntos, cada um com uma proposta diferente.
 
 Se você ainda está formando o vocabulário básico, comece pela [lista de livros para iniciantes]({% post_url 2026-03-14-5-melhores-livros-para-aprender-bitcoin %}). Aqui o foco é compreender e experimentar a tecnologia, não escolher um investimento.
 
@@ -54,6 +54,16 @@ O [repositório oficial](https://github.com/lnbook/lnbook) disponibiliza o texto
 - [Ler o livro no repositório oficial](https://github.com/lnbook/lnbook).
 - [Consultar o livro na Amazon Brasil](https://amzn.to/4v6P9aq) — link afiliado, compra opcional.
 
+## 4. Bitcoin Development Philosophy: compreender as decisões de projeto
+
+**Kalle Rosenbaum e Linnéa Rosenbaum.**
+
+Para quem já entende os fundamentos de blocos, transações e prova de trabalho, o livro aprofunda as escolhas e os compromissos do desenvolvimento do Bitcoin. Os capítulos discutem descentralização, verificação sem terceiros de confiança, privacidade, atualizações do protocolo e pensamento adversarial.
+
+Comece pelo capítulo de descentralização. Escolha uma proposta de mudança no protocolo e registre quais benefícios ela promete, quais custos impõe a quem verifica as regras e quais possibilidades de censura pode criar. Use as perguntas de discussão do livro para revisar seus argumentos.
+
+- [Ler o livro gratuitamente no site oficial](https://bitcoindevphilosophy.com/).
+
 ## Qual escolher primeiro?
 
 | Sua pergunta agora | Leitura sugerida | O que produzir durante o estudo |
@@ -61,6 +71,7 @@ O [repositório oficial](https://github.com/lnbook/lnbook) disponibiliza o texto
 | Como as peças do Bitcoin se conectam? | Mastering Bitcoin | Um mapa do caminho de uma transação |
 | Como acompanhar essas operações em código? | Programming Bitcoin | Exercícios e explicações dos testes |
 | Como canais e rotas Lightning funcionam? | Mastering the Lightning Network | Um desenho de canal e fluxo de pagamento |
+| Como avaliar as escolhas de projeto do Bitcoin? | Bitcoin Development Philosophy | Uma análise dos benefícios e custos de uma mudança no protocolo |
 
 Essas são sugestões de percurso, não uma classificação absoluta dos livros. Os materiais citados acima estão em inglês. Se isso dificultar a leitura, alterne um capítulo curto com uma referência introdutória em português e registre os termos novos.
 
